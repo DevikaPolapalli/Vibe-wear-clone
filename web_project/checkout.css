@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body{
+  font-family: "Inter",sans-serif;
+  height:100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #efefef;
+
+}
+h1,h2{
+  font-family: "Cormorant Garomond",serif;
+}
+#checkout_container{
+  height:80vh;
+  width:60vw;
+  display:flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: rgba(0,0,0,0.24)0px 3;
+}
+#checkout1{
+  flex-basis: 15%;
+  padding-left: 30px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(0,0,0,0.342);
+}
+#checkout1>h1{
+  font-size: 45px;
+}
+#checkout2{
+  flex-basis: 70%;
+  overflow: auto;
+
+}
+#checkout3{
+  flex-basis: 15%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 50px;
+  border-top: 1px solid rgba(0,0,0,0.342);
+}
+#checkout3>button{
+  padding:15px 45px;
+  border:none;
+  border-radius:5px;
+  background-color: rgb(255,4,138);
+  color:white;
+  font-size: 18px;
+  font-weight: 600;
+}
+.product_container{
+  display: flex;
+  padding: 10px;
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: rgba(0,0,0,0.24)0px 3px 8px;
+}
+.product_container1{
+  flex-basis: 15%;
+}
+.product_container2{
+  flex-basis:85%;
+  padding-left: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-evenly;
+}
+@media (max-width: 768px) {
+
+  body{
+    height:auto;
+    padding: 20px 0;
+    align-items: flex-start;
+  }
+
+  #checkout_container{
+    width:95vw;
+    height:auto;
+  }
+
+  #checkout1>h1{
+    font-size:28px;
+  }
+
+  #checkout3{
+    flex-direction: column;
+    gap:15px;
+    padding:20px;
+  }
+
+  #checkout3>button{
+    width:100%;
+  }
+
+  .product_container{
+    flex-direction: column;
+    gap:15px;
+  }
+
+  .product_container1,
+  .product_container2{
+    flex-basis:100%;
+    padding-left:0;
+    align-items: center;
+    text-align: center;
+  }
+}
